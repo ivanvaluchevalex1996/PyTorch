@@ -113,7 +113,7 @@ Test трогаем **один раз в самом конце** (видео 14)
 | Видео 11 | цикл train → val (CE/MSE, accuracy, история) | есть |
 | Видео 12 | `StepLR` на квадратах (+ `ReduceLROnPlateau` в тренажёре `12/`) | есть |
 | Видео 13 | `torch.save(state_dict)` лучших весов по val (+ load) | есть |
-| Видео 14 | EarlyStopping (`patience`) + test один раз на best | есть |
+| Видео 14 | EarlyStopping по **val** (не train), `patience`; test один раз на best | есть |
 | Видео 15 | `FashionMLPDrop`: Dropout после ReLU + `train`/`eval` | есть |
 | Видео 16 | `FashionMLPBN`: BatchNorm1d + `bias=False` + `train`/`eval` | есть |
 | Видео 17–23 | весь CNN-блок — **пропуск**; обзор [`../17-23_cnn/17-23_cnn_обзор.md`](../17-23_cnn/17-23_cnn_обзор.md) | пропуск |
