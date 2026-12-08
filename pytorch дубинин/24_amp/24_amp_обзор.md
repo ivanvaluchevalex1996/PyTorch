@@ -76,6 +76,8 @@ scaler.update()
 
 ## 4. Gradient accumulation + AMP
 
+**Gradient accumulation** — несколько **forward / backward** на маленьких батчах, **`optimizer.step()`** реже: градиенты копятся в `.grad` (сумма или усреднение через `loss / K`), **effective batch** ≈ `micro_batch × K`.
+
 Копим scaled-градиенты несколько микробатчей, `step`/`update` — только на полном effective batch:
 
 ```python
